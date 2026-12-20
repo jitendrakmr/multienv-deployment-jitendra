@@ -62,7 +62,7 @@ docker compose down -v
 - [Architecture](docs/ARCHITECTURE.md)
 - [Testing and screenshot report](docs/TESTING_REPORT.md)
 - [Troubleshooting](docs/TROUBLESHOOTING.md)
-- [VIVA questions](docs/VIVA_QUESTIONS.md)
+
 
 ## Evidence
 Capture real screenshots after deployment and store them in `screenshots/`. Required filenames and what to capture are listed in `docs/TESTING_REPORT.md`. Never claim a test passed until it has been executed.
