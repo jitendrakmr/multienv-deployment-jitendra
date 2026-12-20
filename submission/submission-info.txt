@@ -1,0 +1,10 @@
+Student Name: [ENTER YOUR FULL NAME]
+Repository URL: https://github.com/[YOUR-GITHUB-USERNAME]/multienv-deployment-jitendra
+Deployment Status: [Working / Partial / Issues - update after testing]
+
+Access URLs:
+- Development: http://[YOUR-IP]:3000/dev
+- Production: http://[YOUR-IP]:3000/prod
+- Frontend: http://[YOUR-IP]:3000
+
+Date of Submission: 20-12-2026
